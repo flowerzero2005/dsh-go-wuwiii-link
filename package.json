@@ -1,0 +1,63 @@
+{
+  "name": "dsh-go-wuwiii-link",
+  "version": "0.1.0",
+  "description": "Pair Wuwiii on the same phone with DSH Go's local web session.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "author": "flowerzero2005 (https://github.com/flowerzero2005)",
+  "homepage": "https://github.com/flowerzero2005/dsh-go-wuwiii-link#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/flowerzero2005/dsh-go-wuwiii-link.git"
+  },
+  "bugs": {
+    "url": "https://github.com/flowerzero2005/dsh-go-wuwiii-link/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "dsh-go",
+    "wuwiii",
+    "pairing"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" }
+  },
+  "dshGo": {
+    "v": 1,
+    "title": { "zh": "呜异屋连接", "en": "Wuwiii link" },
+    "icon": "link",
+    "contributes": {
+      "panels": [
+        {
+          "id": "phone-link",
+          "title": { "zh": "连接呜异屋", "en": "Connect Wuwiii" },
+          "icon": "phone",
+          "placement": ["features", "session.tab"]
+        }
+      ]
+    }
+  },
+  "engines": {
+    "node": ">=22.19",
+    "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+  }
+}
