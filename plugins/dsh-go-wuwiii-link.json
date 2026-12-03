@@ -1,6 +1,6 @@
 {
   "name": "dsh-go-wuwiii-link",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "title": { "zh": "呜异屋连接", "en": "Wuwiii link" },
   "summary": {
     "zh": "把本机引擎的登录地址复制出来，到呜异屋手机端粘贴配对。",

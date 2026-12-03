@@ -35,3 +35,8 @@ test('refuses a remote or malformed launch address', () => {
     : { authenticatedUrl: () => 'http://127.0.0.1:3080/' }
   assert.throws(() => pairingUrl(ctx), /valid/)
 })
+
+test('keeps the listening port selected by DSH Go', () => {
+  assert.equal(pairingUrl(host('http://127.0.0.1:3081').ctx), 'http://127.0.0.1:3081/?token=abc123')
+  assert.equal(pairingUrl(host('http://localhost:49152').ctx), 'http://localhost:49152/?token=abc123')
+})
